@@ -1,4 +1,4 @@
-# Greeting Program
+# Gurlal's Python Welcome Project
 
 ## Project Purpose
 This is a simple Python greeting program created to practise Git and GitHub version control.
